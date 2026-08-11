@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Container",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Left Column",
+    "height": 234,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails"
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation See All Prices"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Treatments",
+    "height": 2396,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Natural Strength Overlay €55 60 min. Strengthening builder gel applied over the natural nail for a clean, polis"
+  },
+  {
+    "name": "Container",
+    "height": 2396,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Natural Strength Overlay €55 60 min. Strengthening builder gel applied over the natural nail for a clean, polis"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "BIAB - Natural Strength Overlay €55 60 min. Strengthening builder gel applied over the natural nail for a clean, polis"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Natural Strength Overlay €55 60 min. Strengthening builder gel applied over the natural nail for a clean, polis"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Natural Strength Overlay €55 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€55 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "BIAB - With Color €60 75 min. Builder gel with a refined color finish for long-lasting strength and elegance. Results"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - With Color €60 75 min. Builder gel with a refined color finish for long-lasting strength and elegance."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - With Color €60 75 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€60 75 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "BIAB - Removal & New Set €65 75 - 90 min. Safe removal followed by a fresh BIAB application to maintain nail health."
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Removal & New Set €65 75 - 90 min. Safe removal followed by a fresh BIAB application to maintain nail health."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "BIAB - Removal & New Set €65 75 - 90 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€65 75 - 90 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "Gel Polish Manicure €45 45 - 60 min. Long-lasting gel color with a high-gloss, chip-resistant finish. Results Downti"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Gel Polish Manicure €45 45 - 60 min. Long-lasting gel color with a high-gloss, chip-resistant finish."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Gel Polish Manicure €45 45 - 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€45 45 - 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "Gel Polish - Removal & New Color €50 60 min. Professional removal and fresh gel polish application. Results Downtime"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Gel Polish - Removal & New Color €50 60 min. Professional removal and fresh gel polish application."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Gel Polish - Removal & New Color €50 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€50 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "Russian Manicure €55 with gel polish 60 - 75 min. Precision cuticle work for an ultra-clean, refined nail finish. Re"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Manicure €55 with gel polish 60 - 75 min. Precision cuticle work for an ultra-clean, refined nail finish."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Manicure €55 with gel polish 60 - 75 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€55 with gel polish 60 - 75 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Luxury Manicure €50 60 min. Complete nail care treatment including shaping, cuticle care, exfoliation and hydration."
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Luxury Manicure €50 60 min. Complete nail care treatment including shaping, cuticle care, exfoliation and hydration."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Luxury Manicure €50 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€50 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Healthy, nourished nails and softened hands. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Healthy, nourished nails and softened hands."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Healthy, nourished nails and softened hands."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Nail Repair €7 per nail 10 - 15 min. Repair of a cracked or broken nail using strengthening gel. Results Restored n"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nail Repair €7 per nail 10 - 15 min. Repair of a cracked or broken nail using strengthening gel."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nail Repair €7 per nail 10 - 15 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€7 per nail 10 - 15 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Restored nail structure and seamless finish. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Restored nail structure and seamless finish."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Restored nail structure and seamless finish."
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

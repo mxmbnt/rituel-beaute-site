@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft"
+  },
+  {
+    "name": "Container",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft"
+  },
+  {
+    "name": "Left Column",
+    "height": 234,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal"
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft and effortlessly pol"
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation See All Prices"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Treatments",
+    "height": 1624,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Small Area €45 per session 15 - 20 min. Precise, long-term hair reduction for smaller areas such"
+  },
+  {
+    "name": "Container",
+    "height": 1624,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Small Area €45 per session 15 - 20 min. Precise, long-term hair reduction for smaller areas such"
+  },
+  {
+    "name": "Default",
+    "height": 306,
+    "background": "rgb(249, 249, 249)",
+    "text": "Laser Hair Removal - Small Area €45 per session 15 - 20 min. Precise, long-term hair reduction for smaller areas such"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Small Area €45 per session 15 - 20 min. Precise, long-term hair reduction for smaller areas such"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Small Area €45 per session 15 - 20 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€45 per session 15 - 20 min."
+  },
+  {
+    "name": "Info",
+    "height": 99,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Maintenance may be needed once or twice per year. Downtime No do"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Maintenance may be needed once or twice per year."
+  },
+  {
+    "name": "Text",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Maintenance may be needed once or twice per year."
+  },
+  {
+    "name": "Text",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Permanent hair reduction after 6-8 sessions. Maintenance may be needed once or twice per year."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness may occur for a few hours."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness may occur for a few hours."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Laser Hair Removal - Medium Area €75 per session 20 - 30 min. Effective hair reduction for areas such as underarms o"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Medium Area €75 per session 20 - 30 min. Effective hair reduction for areas such as underarms o"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Medium Area €75 per session 20 - 30 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€75 per session 20 - 30 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Occasional maintenance recommended. Downtime No downtime. Tempor"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Occasional maintenance recommended."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent hair reduction after 6-8 sessions. Occasional maintenance recommended."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Temporary redness possible."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Temporary redness possible."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Laser Hair Removal - Large Area €250 per session 45 - 60 min. Comprehensive treatment for smooth, hair-free legs with"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Large Area €250 per session 45 - 60 min. Comprehensive treatment for smooth, hair-free legs with"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Large Area €250 per session 45 - 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€250 per session 45 - 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Long-term hair reduction after 6-8 sessions. Downtime No downtime. Mild redness possible."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Long-term hair reduction after 6-8 sessions."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Long-term hair reduction after 6-8 sessions."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness possible."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness possible."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Laser Hair Removal - Full Body €450 per session 90 - 120 min. A complete solution for long-term hair reduction across"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Full Body €450 per session 90 - 120 min. A complete solution for long-term hair reduction across"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Full Body €450 per session 90 - 120 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€450 per session 90 - 120 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent reduction after a full treatment cycle. Downtime No downtime. Slight skin sensitivity may occur."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent reduction after a full treatment cycle."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Permanent reduction after a full treatment cycle."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Slight skin sensitivity may occur."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Slight skin sensitivity may occur."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Laser Hair Removal - Package from €240 Duration varies per area Complete treatment course for optimal, long-lasting"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Package from €240 Duration varies per area Complete treatment course for optimal, long-lasting"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Package from €240 Duration varies per area"
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "from €240 Duration varies per area"
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Best long-term results achieved after completing full course. Downtime None"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Best long-term results achieved after completing full course."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Best long-term results achieved after completing full course."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime None"
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime None"
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

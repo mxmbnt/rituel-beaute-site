@@ -1,0 +1,81 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+P: Get in Touch
+SPAN: Book
+SPAN: Your
+SPAN: Consultation.
+P: Take the first step toward your aesthetic goals. Schedule a complimentary consultation with our expert team.
+P: Phone
+H4: +(555) 123-4567
+P: Mon - Sat, 10am - 6pm
+P: Email
+H4: info@eclataesthetics.com
+P: Reply within 24 hours
+P: Location
+H4: Museumplein 21
+P: 1071DJ Amsterdam
+P: Opening Hours
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: First Name (required)
+P: Last Name (required)
+P: Email (requried)
+P: Message (requried)
+P: Submit
+P: Our Team
+SPAN: Meet
+SPAN: the
+SPAN: experts
+SPAN: behind
+SPAN: your
+SPAN: glow.
+P: A multidisciplinary team of certified professionals, united by passion, precision and care.
+H3: Dr. Suze van Dijk
+H5: Medical Aesthetic Physician
+P: Facial harmony & subtle injectables.
+H3: Anna Lindström
+H5: Lead Skin Therapist
+P: Texture refinement & glow treatments.
+H3: Leila de Vries
+H5: Senior Aesthetic Physician
+P: Advanced skin rejuvenation.
+P: FAQ
+SPAN: Have
+SPAN: a
+SPAN: question?
+SPAN: We're
+SPAN: here
+SPAN: to
+SPAN: help.
+P: Everything you need to know before booking your appointment.
+P: Still have questions? Our team is happy to assist you.
+H5: Do I need a consultation before booking a treatment?
+H5: How do I prepare for my appointment?
+H5: Is there any downtime?
+H5: Are your treatments safe?
+H5: Can I combine treatments?
+H5: What is your cancellation policy?
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

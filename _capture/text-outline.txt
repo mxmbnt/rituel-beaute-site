@@ -1,0 +1,147 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Refined
+SPAN: Beauty.
+SPAN: Expert
+SPAN: Precision.
+P: From brows and lashes to advanced aesthetic treatments, we enhance your natural beauty with expert care and precision.
+P: Book Appontment
+P: View Treatments
+P: 5 ★ Rated Studio ● Certified Specialists ● Premium Products
+P: Brows
+P: Lashes
+P: Injectables
+P: Nails
+P: Skin Treatment
+SPAN: 15+
+P: Years of Exprience
+SPAN: 10,000+
+P: Happy Clients
+SPAN: 25+
+P: Treatment Options
+SPAN: 98%
+P: Satisfaction Rate
+P: Empower your skincare
+SPAN: The
+SPAN: perfect
+SPAN: balance
+SPAN: between
+SPAN: clinical
+SPAN: expertise
+SPAN: and
+SPAN: refined
+SPAN: beauty
+SPAN: .
+P: Seasonal Highlight
+SPAN: Platinum
+SPAN: Glow
+SPAN: Facial
+P: Luminous Complexion
+P: Advanced Japanese Technology
+P: Deep Cell Renewal
+P: Learn More
+P: Experience our most exclusive facial powered by cutting-edge Japanese skincare technology for radiant, youthful skin.
+P: Discover Facials
+H3: Clinical-Grade Safety
+P: All treatments are performed using carefully selected, medically approved formulations and advanced techniques to ensure safe, refined results.
+P: More About Éclat
+P: Our Services
+SPAN: What
+SPAN: we
+SPAN: offer.
+P: Feel the difference with expert care that restores and revitalizes.
+P: Full Services List
+P: Most Popular
+H3: Laser Hair Removal
+P: A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft and effortlessly polished.
+P: Explore Treatment
+H3: Injectables
+P: Refined, natural-looking enhancements performed with precision and care.
+H3: Skin Treatments
+P: Advanced treatments designed to restore glow and refine texture.
+H3: Nails
+P: Strengthening and aesthetic nail treatments for polished results.
+H3: Lashes & Brows
+P: Enhance definition and symmetry with tailored lash and brow treatments.
+P: Skin Analysis
+SPAN: Your
+SPAN: journey
+SPAN: to
+SPAN: radiant
+SPAN: skin.
+P: Our Advanced Skin Analysis Test provides a detailed insight into your skin's health, identifying concerns and helping you choose the most effective treatments.
+P: { Step 1 }
+H4: In-Depth Analysis
+P: We start with a personal skin analysis. Our specialists take the time to understand your unique skin needs and goals.
+P: { Step 2 }
+H4: Custom Treatment Plan
+P: We create a tailor-made plan targeting your skin type and condition, utilizing advanced techniques like microneedling and light therapy.
+P: { Step 3 }
+H4: Lasting Results & Advice
+P: See immediate results after treatment. We provide a clear plan for follow-up and advice on nutrition and skincare to support your skin from within.
+P: Testimonials
+SPAN: our
+SPAN: clients
+SPAN: say
+P: Subtle, balanced and beautifully natural. I feel like myself - just more refreshed.
+P: Lip Filler
+P: Jennifer K.
+P: My skin has never looked this luminous. Smooth, hydrated and glowing without makeup.
+P: Platinum Glow Facial
+P: Hannah W.
+P: Perfect shape, perfectly natural. It completely lifted my face without looking overdone.
+P: Brow Lamination
+P: E.
+P: Exclusive Launch
+SPAN: Summer
+SPAN: Skin
+SPAN: Soirée.
+P: An intimate evening unveiling our latest Hyrdo-Infusion technology - designed for radiant, natural-looking results.
+P: 🗓️  December 13
+P: ⏰  7pm - 10pm
+P: 📍  Éclat Main Hall
+H5: The Experience
+H5: Why Attend
+P: RSVP Now
+P: Limited guest list ● RSVP required
+P: FAQ
+SPAN: Have
+SPAN: a
+SPAN: question?
+SPAN: We're
+SPAN: here
+SPAN: help.
+P: Everything you need to know before booking your appointment.
+P: Still have questions? Our team is happy to assist you.
+H5: Do I need a consultation before booking a treatment?
+H5: How do I prepare for my appointment?
+H5: Is there any downtime?
+H5: Are your treatments safe?
+H5: Can I combine treatments?
+H5: What is your cancellation policy?
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

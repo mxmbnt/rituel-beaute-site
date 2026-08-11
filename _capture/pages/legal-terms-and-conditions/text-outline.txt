@@ -1,0 +1,73 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Terms
+SPAN: and
+SPAN: Conditions
+P: Effective Date: March 2025
+P: Welcome to Éclat Aesthetics (“we,” “our,” or “us”).
+P: These Terms & Conditions govern your use of our website and services. By accessing or using our website, booking treatments, or purchasing services, you agree to be bound by these Terms.
+P: If you do not agree, please do not use our website or services.
+H2: 1. Services
+H2: 2. Appointments & Cancellations
+P: Appointments may be booked through our website, phone, or in person.
+P: Please note:
+P: Cancellations must be made at least [Insert Timeframe, e.g., 24 hours] in advance.
+P: Late cancellations or missed appointments may be subject to a cancellation fee.
+P: We reserve the right to reschedule appointments due to unforeseen circumstances.
+P: Specific cancellation policies should be reviewed at the time of booking.
+H2: 3. Payments
+P: Payment is due at the time of service unless otherwise agreed. We accept payment via approved payment methods listed on our website. Prices are subject to change without prior notice. We reserve the right to correct pricing errors at any time.
+H2: 4. Medical Disclaimer
+H2: 5. Results Disclaimer
+P: Individual results vary. We do not guarantee specific outcomes from treatments or services. Before-and-after examples shown on the website are illustrative and do not guarantee similar results.
+H2: 6. Intellectual Property
+P: All content on this website — including text, images, branding, graphics, and design — is the property of Éclat Aesthetics unless otherwise stated. You may not copy, reproduce, distribute, or use any content without prior written permission.
+H2: 7. Website Use
+P: You agree not to:
+P: Use the website for unlawful purposes
+P: Attempt to gain unauthorized access to systems
+P: Interfere with website functionality
+P: Submit false or misleading information
+P: We reserve the right to suspend access if misuse is detected.
+H2: 8. Limitation of Liability
+P: To the fullest extent permitted by law, Éclat Aesthetics shall not be liable for:
+P: Indirect or consequential damages
+P: Loss of data
+P: Service interruptions
+P: Dissatisfaction with treatment results
+P: Nothing in these Terms limits liability where prohibited by law.
+H2: 9. Privacy
+P: Your use of our website is also governed by our Privacy Policy. Please review our Privacy Policy to understand how we collect and process personal data.
+H2: 10. Governing Law
+P: These Terms shall be governed by and interpreted in accordance with the laws of: The Netherlands. Any disputes shall be subject to the exclusive jurisdiction of the courts of that location.
+H2: 11. Changes to These Terms
+P: We may update these Terms & Conditions at any time. Updated versions will be posted on this page with a revised Effective Date.
+H2: 12. Contact Information
+P: If you have questions regarding these Terms, please contact:
+P: Éclat Aesthetics
+P: Museumplein 21, 1071 DJ Amsterdam
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: Contact Us
+H4: Location
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

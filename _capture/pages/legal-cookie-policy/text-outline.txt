@@ -1,0 +1,86 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Cookie
+SPAN: Policy
+P: Effective Date: March 2026
+P: This Cookie Policy explains how Éclat Aesthetics (“we,” “our,” or “us”) uses cookies and similar technologies when you visit our website.
+P: By continuing to browse or use our website, you agree to our use of cookies as described below.
+H2: 1. What Are Cookies?
+P: Cookies are small text files stored on your device (computer, tablet, or smartphone) when you visit a website. They help websites function properly, improve user experience, and provide insights into how the site is used.
+H2: 2. Types of Cookies We Use
+P: We may use the following types of cookies:
+H5: Essential Cookies
+P: These cookies are necessary for the website to function properly. They enable:
+P: Page navigation
+P: Secure access to certain areas
+P: Booking functionality
+P: Form submissions
+P: Without these cookies, the website may not operate correctly.
+H3: Analytics Cookies
+P: These cookies help us understand how visitors interact with our website.
+P: They collect information such as:
+P: Pages visited
+P: Time spent on the website
+P: Traffic sources
+P: Device and browser type
+P: This information helps us improve performance and user experience.
+H3: Functional Cookies
+P: These cookies allow the website to remember your preferences, such as:
+P: Language settings
+P: Form inputs
+P: Region or location
+P: They enhance your browsing experience.
+H3: Marketing Cookies
+P: Where applicable, marketing cookies may be used to:
+P: Deliver relevant advertisements
+P: Measure advertising performance
+P: Personalize content
+P: These cookies may be set by third-party advertising partners.
+H2: 3. Third-Party Cookies
+P: Some cookies may be placed by third-party services integrated into our website, such as:
+P: Analytics providers
+P: Payment processors
+P: Booking systems
+P: Social media platforms
+P: We do not control these third-party cookies. Please review their respective privacy policies for more information.
+H2: 4. Managing Cookies
+P: You can control or disable cookies through your browser settings.
+P: Most browsers allow you to:
+P: View stored cookies
+P: Delete cookies
+P: Block cookies
+P: Receive alerts before cookies are placed
+P: Please note that disabling certain cookies may affect website functionality.
+H2: 5. Consent
+P: Where required by law (such as under GDPR), we will request your consent before placing non-essential cookies on your device. You may withdraw your consent at any time by adjusting your browser settings or cookie preferences.
+H2: 6. Updates to This Policy
+P: We may update this Cookie Policy from time to time. Any changes will be posted on this page with an updated Effective Date.
+H2: 7. Contact Us
+P: If you have questions about our use of cookies, please contact:
+P: Éclat Aesthetics
+P: Museumplein 21, 1071 DJ Amsterdam
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: Contact Us
+H4: Location
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

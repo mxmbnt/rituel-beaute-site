@@ -1,0 +1,320 @@
+{
+ "legal": {
+  "mentions-legales": {
+   "blocks": [
+    {
+     "tag": "H2",
+     "text": "1. Éditeur du site"
+    },
+    {
+     "tag": "P",
+     "text": "Raison sociale : Rituel Beauté"
+    },
+    {
+     "tag": "P",
+     "text": "Statut : Entreprise individuelle"
+    },
+    {
+     "tag": "P",
+     "text": "Dirigeante : Ruth"
+    },
+    {
+     "tag": "P",
+     "text": "Adresse : 21 rue du Vercors, 42230 Roche la Molière"
+    },
+    {
+     "tag": "P",
+     "text": "Email : rituel.beaute42@gmail.com"
+    },
+    {
+     "tag": "P",
+     "text": "SIRET : [Numéro SIRET]"
+    },
+    {
+     "tag": "H2",
+     "text": "2. Hébergement"
+    },
+    {
+     "tag": "P",
+     "text": "Hébergeur : DIGITAL VISION"
+    },
+    {
+     "tag": "P",
+     "text": "Site web : www.digitalvision.fr"
+    },
+    {
+     "tag": "H2",
+     "text": "3. Propriété intellectuelle"
+    },
+    {
+     "tag": "P",
+     "text": "L'ensemble du contenu de ce site (textes, images, vidéos, logos, icônes, etc.) est la propriété exclusive de Rituel Beauté ou de ses partenaires. Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans autorisation écrite préalable de Rituel Beauté."
+    },
+    {
+     "tag": "P",
+     "text": "Toute exploitation non autorisée du site ou de son contenu sera considérée comme constitutive d'une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de la propriété intellectuelle."
+    },
+    {
+     "tag": "H2",
+     "text": "4. Limitation de responsabilité"
+    },
+    {
+     "tag": "P",
+     "text": "Rituel Beauté s'efforce d'assurer au mieux l'exactitude et la mise à jour des informations diffusées sur ce site. Toutefois, Rituel Beauté ne peut garantir l'exactitude, la précision ou l'exhaustivité des informations mises à disposition sur ce site."
+    },
+    {
+     "tag": "P",
+     "text": "En conséquence, Rituel Beauté décline toute responsabilité pour toute imprécision, inexactitude ou omission portant sur des informations disponibles sur ce site, ainsi que pour tous dommages résultant d'une intrusion frauduleuse d'un tiers ayant entraîné une modification des informations mises à disposition sur le site."
+    },
+    {
+     "tag": "H2",
+     "text": "5. Liens hypertextes"
+    },
+    {
+     "tag": "P",
+     "text": "Le site peut contenir des liens hypertextes vers d'autres sites. Rituel Beauté n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu. La décision d'activer ces liens relève de la pleine et entière responsabilité de l'utilisateur."
+    },
+    {
+     "tag": "H2",
+     "text": "6. Droit applicable"
+    },
+    {
+     "tag": "P",
+     "text": "Les présentes mentions légales sont régies par le droit français. En cas de litige, les tribunaux français seront seuls compétents."
+    },
+    {
+     "tag": "H2",
+     "text": "7. Contact"
+    },
+    {
+     "tag": "P",
+     "text": "Pour toute question relative aux présentes mentions légales, vous pouvez nous contacter à l'adresse suivante : rituel.beaute42@gmail.com"
+    }
+   ]
+  },
+  "politique-confidentialite": {
+   "blocks": [
+    {
+     "tag": "P",
+     "text": "La présente politique de confidentialité a pour but d'informer les utilisateurs du site Rituel Beauté sur la manière dont leurs données personnelles sont collectées, traitées et protégées, conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés."
+    },
+    {
+     "tag": "H2",
+     "text": "1. Responsable du traitement"
+    },
+    {
+     "tag": "P",
+     "text": "Responsable : Rituel Beauté - Ruth"
+    },
+    {
+     "tag": "P",
+     "text": "Adresse : 21 rue du Vercors, 42230 Roche la Molière"
+    },
+    {
+     "tag": "P",
+     "text": "Email : rituel.beaute42@gmail.com"
+    },
+    {
+     "tag": "H2",
+     "text": "2. Données personnelles collectées"
+    },
+    {
+     "tag": "P",
+     "text": "Dans le cadre de l'utilisation de notre site et de nos services, nous sommes susceptibles de collecter les données personnelles suivantes :"
+    },
+    {
+     "tag": "P",
+     "text": "Nom et prénom"
+    },
+    {
+     "tag": "P",
+     "text": "Adresse email"
+    },
+    {
+     "tag": "P",
+     "text": "Numéro de téléphone"
+    },
+    {
+     "tag": "P",
+     "text": "Données de navigation (cookies, adresse IP)"
+    },
+    {
+     "tag": "H2",
+     "text": "3. Finalités du traitement"
+    },
+    {
+     "tag": "P",
+     "text": "Vos données personnelles sont collectées pour les finalités suivantes :"
+    },
+    {
+     "tag": "P",
+     "text": "Répondre à vos demandes de contact"
+    },
+    {
+     "tag": "P",
+     "text": "Gérer vos rendez-vous et prestations"
+    },
+    {
+     "tag": "P",
+     "text": "Vous envoyer des informations sur nos services (avec votre consentement)"
+    },
+    {
+     "tag": "P",
+     "text": "Améliorer notre site et nos services"
+    },
+    {
+     "tag": "P",
+     "text": "Respecter nos obligations légales"
+    },
+    {
+     "tag": "H2",
+     "text": "4. Base légale du traitement"
+    },
+    {
+     "tag": "P",
+     "text": "Le traitement de vos données personnelles est fondé sur votre consentement, l'exécution d'un contrat (prise de rendez-vous), nos intérêts légitimes (amélioration de nos services) ou le respect de nos obligations légales."
+    },
+    {
+     "tag": "H2",
+     "text": "5. Destinataires des données"
+    },
+    {
+     "tag": "P",
+     "text": "Vos données personnelles sont destinées uniquement à Rituel Beauté et ne sont jamais vendues à des tiers. Elles peuvent être partagées avec :"
+    },
+    {
+     "tag": "P",
+     "text": "Notre prestataire de réservation en ligne (Planity)"
+    },
+    {
+     "tag": "P",
+     "text": "Notre hébergeur (DIGITAL VISION)"
+    },
+    {
+     "tag": "P",
+     "text": "Les autorités compétentes en cas d'obligation légale"
+    },
+    {
+     "tag": "H2",
+     "text": "6. Durée de conservation"
+    },
+    {
+     "tag": "P",
+     "text": "Vos données personnelles sont conservées pendant une durée de 3 ans à compter de votre dernière interaction avec nous. Passé ce délai, vos données seront supprimées ou anonymisées."
+    },
+    {
+     "tag": "H2",
+     "text": "7. Vos droits"
+    },
+    {
+     "tag": "P",
+     "text": "Conformément au RGPD, vous disposez des droits suivants concernant vos données personnelles :"
+    },
+    {
+     "tag": "P",
+     "text": "Droit d'accès"
+    },
+    {
+     "tag": "P",
+     "text": "Obtenir une copie de vos données"
+    },
+    {
+     "tag": "P",
+     "text": "Droit de rectification"
+    },
+    {
+     "tag": "P",
+     "text": "Corriger vos données inexactes"
+    },
+    {
+     "tag": "P",
+     "text": "Droit à l'effacement"
+    },
+    {
+     "tag": "P",
+     "text": "Demander la suppression de vos données"
+    },
+    {
+     "tag": "P",
+     "text": "Droit à la limitation"
+    },
+    {
+     "tag": "P",
+     "text": "Limiter le traitement de vos données"
+    },
+    {
+     "tag": "P",
+     "text": "Droit à la portabilité"
+    },
+    {
+     "tag": "P",
+     "text": "Recevoir vos données dans un format structuré"
+    },
+    {
+     "tag": "P",
+     "text": "Droit d'opposition"
+    },
+    {
+     "tag": "P",
+     "text": "Vous opposer au traitement de vos données"
+    },
+    {
+     "tag": "P",
+     "text": "Pour exercer ces droits, contactez-nous à : rituel.beaute42@gmail.com"
+    },
+    {
+     "tag": "H2",
+     "text": "8. Cookies"
+    },
+    {
+     "tag": "P",
+     "text": "Notre site utilise des cookies pour améliorer votre expérience de navigation. Les cookies sont de petits fichiers texte stockés sur votre appareil."
+    },
+    {
+     "tag": "P",
+     "text": "Types de cookies utilisés :"
+    },
+    {
+     "tag": "P",
+     "text": "Cookies essentiels : nécessaires au fonctionnement du site"
+    },
+    {
+     "tag": "P",
+     "text": "Cookies analytiques : pour comprendre comment vous utilisez notre site"
+    },
+    {
+     "tag": "P",
+     "text": "Vous pouvez gérer vos préférences de cookies via les paramètres de votre navigateur."
+    },
+    {
+     "tag": "H2",
+     "text": "9. Sécurité des données"
+    },
+    {
+     "tag": "P",
+     "text": "Nous mettons en œuvre toutes les mesures techniques et organisationnelles appropriées pour protéger vos données personnelles contre tout accès non autorisé, modification, divulgation ou destruction. Notre site utilise le protocole HTTPS pour sécuriser les échanges de données."
+    },
+    {
+     "tag": "H2",
+     "text": "10. Réclamation"
+    },
+    {
+     "tag": "P",
+     "text": "Si vous estimez que le traitement de vos données personnelles constitue une violation de vos droits, vous pouvez introduire une réclamation auprès de la Commission Nationale de l'Informatique et des Libertés (CNIL) : www.cnil.fr"
+    },
+    {
+     "tag": "H2",
+     "text": "11. Modification de la politique"
+    },
+    {
+     "tag": "P",
+     "text": "Nous nous réservons le droit de modifier cette politique de confidentialité à tout moment. Toute modification sera publiée sur cette page avec la date de mise à jour."
+    },
+    {
+     "tag": "P",
+     "text": "Dernière mise à jour : Janvier 2026"
+    }
+   ]
+  }
+ }
+}

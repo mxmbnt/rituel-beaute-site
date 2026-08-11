@@ -1,0 +1,60 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Éclat
+SPAN: Aesthetics.
+P: At Éclat Aesthetics, we enhance your natural beauty, with expert care, advanced techniques and a calming, luxurious environment.
+SPAN: Meet
+SPAN: Suze
+SPAN: van
+SPAN: Dijk.
+H5: Founder & Medical Aesthetic Physician
+P: With over 10 years of experience in advanced aesthetics. Suze van Dijk has created Éclat Aesthetics to be your sanctuary for refined beauty. Her meticulous approach ensures personalized, natural-looking results in the most serene setting.
+P: Certified Medical Aesthetician
+P: Master Injector Specialist
+P: 10+ Years of Experience
+P: Our Team
+SPAN: the
+SPAN: experts
+SPAN: behind
+SPAN: your
+SPAN: glow.
+P: A multidisciplinary team of certified professionals, united by passion, precision and care.
+H3: Dr. Suze van Dijk
+H5: Medical Aesthetic Physician
+P: Facial harmony & subtle injectables.
+H3: Anna Lindström
+H5: Lead Skin Therapist
+P: Texture refinement & glow treatments.
+H3: Leila de Vries
+H5: Senior Aesthetic Physician
+P: Advanced skin rejuvenation.
+H4: Our Clinic
+H4: Book a Consultation
+P: Meet our team in person
+P: Schedule Appointment
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

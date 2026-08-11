@@ -1,0 +1,87 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Lashes
+SPAN: &
+SPAN: Brows
+P: Enhance definition and symmetry with tailored lash and brow treatments.
+P: Book a Consultation
+P: See All Prices
+H3: Lash Lift
+H4: €65
+P: 45 - 60 min.
+P: A lifting treatment that enhances your natural lashes for a longer, open-eye effect.
+P: Results
+P: Lashes appear lifted and darker without extensions. Results last 6-8 weeks.
+P: Downtime
+P: Free Consultation
+H3: Lash Lift & Tint
+H4: €75
+P: 60 min.
+P: Lifted lashes combined with a deep tint for added definition and contrast.
+P: Darker, lifted lashes with mascara-like definition. Lasts 6-8 weeks.
+H3: Classic Lash Extensions
+H4: €95
+P: (new set)
+P: 90 - 120 min.
+P: One extension applied per natural lash for a refined, natural enhancement.
+P: Refills recommended every 2-3 weeks.
+H3: Russian Volume Lash Extensions
+H4: €115
+P: 120 min.
+P: Multiple ultra-fine extensions applied per lash for fuller, dramatic volume.
+P: Dense, voluminous lashes. Refills every 2-3 weeks.
+H3: Lash Refill
+H4: €55 - €75
+P: (depending on style & timing)
+P: 60 - 75 min.
+P: Maintenance appointment to refresh and rebalance existing extensions.
+H3: Brow Shaping
+H4: €25
+P: 20 - 30 min.
+P: Precision shaping tailored to your facial structure for balanced defintion.
+P: Clean, structured brows enhancing your natural features.
+H3: Brow Tint
+H4: €20
+P: 20 min.
+P: Subtle tinting to enhance brow depth and definition.
+P: Fuller-looking brows lasting 3-4 weeks.
+H3: Brow Lamination
+H4: €60
+P: 45 min.
+P: A smoothing treatment that lifts and sets brow hairs into a fuller shape.
+P: Fluffier, more defined brows lasting 6-8 weeks.
+H3: Brow Lamination & Tint
+H4: €70
+P: Lifted, sculpted brows combined with tint for enhanced depth and symmetry.
+P: Structured, fuller brows lasting 6-8 weeks.
+H3: Signature Lash & Brow Treatment
+H4: €125
+P: 75 - 90 min.
+P: A combined lash lift and brow lamination for a complete eye-framing transformation.
+P: Lifted lashes and sculpted brows lasting 6-8 weeks.
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

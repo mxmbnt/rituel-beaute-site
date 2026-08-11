@@ -1,0 +1,87 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Injectables
+P: Refined, natural-looking enhancements performed with precision and care.
+P: Book a Consultation
+P: See All Prices
+H3: Excessive Sweating (Hyperhidrosis)
+P: From
+H4: €395
+P: per area
+P: 30 - 40 min.
+P: Long-lasting reduction of underarm perspiration.
+P: Results
+P: Reduction within 7-14 days. Results last 6-9 months.
+P: Downtime
+P: No downtime.
+P: Free Consultation
+H3: Profhilo - Skin Remodeling Treatment
+H4: €275
+P: per session
+P: 30 min.
+P: Advanced injectable hydration that improves skin firmness and elasticity.
+P: Improved texture and glow within 4 weeks. Two sessions recommended. Results last 6-9 months.
+P: Small injection bumps for 24-48 hours.
+H3: Under Eye Filler
+H4: €399
+P: 30 - 45 min.
+P: Softens hollow under-eyes for a fresher, well-rested appearance.
+P: Immediate improvement. Results last 12-18 months.
+P: Mild swelling or bruising possible for several days.
+H3: Jawline Contouring
+H4: €349
+P: per 1 ml
+P: Enhances facial definition with structured yet natural contouring.
+P: Visible improvement immediately. Results last 12-18 months.
+P: Possible swelling or mild bruising for 3-5 days.
+H3: Cheek Filler
+P: Restores volume and enhances facial structure with refined lift.
+P: Immediate lifting effect. Results last 12-18 months.
+P: Mild swelling or tenderness for a few days.
+H3: Lip Enhancement Hyaluronic Acid
+H4: €249
+P: Naturally enhanced volume and contour with soft, balanced defintion.
+P: Immediate volume. Final result after 1-2 weeks once swelling settles. Lasts 9-12 months.
+P: Swelling and mild bruising possible for 2-5 days.
+H3: Natural Looking Botox - 3 Zones
+P: Comprehensive wrinkle relaxation for a refreshed yet natural appearance.
+P: Smoother appearance within 7-14 days. Results last 3-4 months.
+P: No downtime. Temporary mild swelling possible.
+H3: Natural Looking Botox - 2 Zones
+H4: €295
+P: 25 - 35 min.
+P: Refined wrinkle reduction across two facial areas for balanced results.
+P: Full effect visible after 10-14 days. Results last 3-4 months.
+P: No downtime. Minor swelling or tenderness possible.
+H3: Natural Looking Botox - 1 Zone
+H4: €195
+P: 20 - 30 min.
+P: Subtle softening of dynamic lines while maintaining natural expression.
+P: Visible smoothing within 3-7 days. Results last approximately 3-4 months.
+P: No downtime. Mild redness or small bumps may occur for a few hours.
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

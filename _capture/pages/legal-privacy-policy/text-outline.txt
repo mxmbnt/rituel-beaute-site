@@ -1,0 +1,99 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Privacy
+SPAN: Policy
+P: Effective Date: March 2026
+P: Éclat Aesthetics (“we,” “our,” or “us”) respects your privacy and is committed to protecting the personal data you share with us.
+P: This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, book treatments, purchase services, or otherwise interact with us (collectively, the “Service”).
+P: We comply with applicable data protection laws, including the General Data Protection Regulation (GDPR) and other relevant privacy regulations.
+P: By using our Service, you agree to the practices described in this policy.
+H2: 1. Information We Collect
+P: We may collect the following categories of personal information:
+H5: Contact Information
+P: Name
+P: Email address
+P: Phone number
+P: Address
+H5: Booking & Service Information
+P: Appointment details
+P: Treatment preferences
+P: Consultation notes (where applicable)
+H5: Payment Information
+P: Payment details processed securely via third-party payment providers
+P: (We do not store full credit card information.)
+H5: Technical Information
+P: IP address
+P: Browser type
+P: Device information
+P: Usage data and analytics
+H5: Communications
+P: Emails, messages, inquiries, and feedback
+H2: 2. How We Use Your Information
+P: We use your information to:
+P: Process bookings and provide services
+P: Communicate appointment confirmations and updates
+P: Respond to inquiries and customer support requests
+P: Improve our website and service offerings
+P: Send marketing communications (where consent has been given)
+P: Comply with legal obligations
+H2: 3. How We Share Your Information
+P: We do not sell your personal data. We may share your information with:
+P: Service Providers
+P: Trusted third parties such as payment processors, booking platforms, email providers, and website analytics services.
+P: Legal Authorities
+P: Where required to comply with applicable laws or to protect our legal rights.
+P: Business Transfers
+P: In the event of a merger, acquisition, or business restructuring.
+H2: 4. Cookies & Tracking Technologies
+P: We use cookies and similar technologies to:
+P: Improve website performance
+P: Analyze site traffic
+P: Enhance user experience
+P: Support marketing efforts
+P: You may control or disable cookies through your browser settings.
+H2: 5. Your Rights
+P: Depending on your location, you may have the right to:
+P: Access your personal data
+P: Correct inaccurate information
+P: Request deletion of your data
+P: Withdraw consent to marketing communications
+P: Restrict or object to data processing
+P: Request a copy of your data
+P: To exercise your rights, please contact us at: info@eclataesthetics.com
+H2: 6. Data Security
+P: We implement appropriate technical and organizational measures to protect your personal data. While we take reasonable steps to safeguard your information, no system can guarantee absolute security.
+H2: 7. Data Retention
+P: We retain personal data only as long as necessary to fulfill the purposes outlined in this policy, or as required by law.
+H2: 8. Children’s Privacy
+P: Our services are not intended for individuals under the age of 16. We do not knowingly collect personal data from children.
+H2: 9. Changes to This Policy
+P: We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised “Effective Date.”
+H2: 10. Contact Information
+P: If you have questions regarding this Privacy Policy or your personal data, please contact:
+P: Éclat Aesthetics
+P: Museumplein 21, 1071 DJ Amsterdam
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: Contact Us
+H4: Location
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

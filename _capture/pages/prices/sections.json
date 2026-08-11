@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 406,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Prices for every beauty need. See our prices and find the treatment that suits you. We believe in transparenc"
+  },
+  {
+    "name": "Container",
+    "height": 406,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Prices for every beauty need. See our prices and find the treatment that suits you. We believe in transparenc"
+  },
+  {
+    "name": "Left Column",
+    "height": 246,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Prices for every beauty need. See our prices and find the treatment that suits you. We believe in transparenc"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Prices for every beauty need."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "See our prices and find the treatment that suits you. We believe in transparency, quality, and honest advice."
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation View Services"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Prices",
+    "height": 4165,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "All Laser Hair Removal Injectables Skin Treatments Nails Lashes & Brows Hydrafacial €120 45 - 60 min. Chemical P"
+  },
+  {
+    "name": "Container",
+    "height": 4165,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "All Laser Hair Removal Injectables Skin Treatments Nails Lashes & Brows Hydrafacial €120 45 - 60 min. Chemical P"
+  },
+  {
+    "name": "Filter + Search",
+    "height": 278,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "All Laser Hair Removal Injectables Skin Treatments Nails Lashes & Brows"
+  },
+  {
+    "name": "Filter",
+    "height": 214,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "All Laser Hair Removal Injectables Skin Treatments Nails Lashes & Brows"
+  },
+  {
+    "name": "Prices",
+    "height": 4005,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Hydrafacial €120 45 - 60 min. Chemical Peel - Light €95 30 min. Chemical Peel - Advanced €150 30 - 45 min. Microne"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Classic Lash Extensions €95 (new set)"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€95 (new set)"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Volume Lash Extensions €115 (new set)"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€115 (new set)"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Refill €55 - €75 (depending on style & timing)"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€55 - €75 (depending on style & timing)"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Manicure €55 with gel polish"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€55 with gel polish"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nail Repair €7 per nail"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€7 per nail"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €395 per area"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Profhilo - Skin Remodeling Treatment €275 per session"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€275 per session"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Jawline Contouring From €349 per 1 ml"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €349 per 1 ml"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Cheek Filler From €349 per 1 ml"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €349 per 1 ml"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lip Enhancement Hyaluronic Acid From €249 per 1 ml"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €249 per 1 ml"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Small Area €45 per session"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€45 per session"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Medium Area €75 per session"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€75 per session"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Large Area €250 per session"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€250 per session"
+  },
+  {
+    "name": "Title + Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal - Full Body €450 per session"
+  },
+  {
+    "name": "Price",
+    "height": 50,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€450 per session"
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Intro",
+    "height": 463,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Get in Touch Book Your Consultation. Take the first step toward your aesthetic goals. Schedule a complimentary consult"
+  },
+  {
+    "name": "Container",
+    "height": 463,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Get in Touch Book Your Consultation. Take the first step toward your aesthetic goals. Schedule a complimentary consult"
+  },
+  {
+    "name": "Content",
+    "height": 223,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Get in Touch Book Your Consultation. Take the first step toward your aesthetic goals. Schedule a complimentary consult"
+  },
+  {
+    "name": "Heading",
+    "height": 123,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book Your Consultation."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Take the first step toward your aesthetic goals. Schedule a complimentary consultation with our expert team."
+  },
+  {
+    "name": "Contact",
+    "height": 751,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Phone +(555) 123-4567 Mon - Sat, 10am - 6pm Email info@eclataesthetics.com Reply within 24 hours Location Museump"
+  },
+  {
+    "name": "Container",
+    "height": 751,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Phone +(555) 123-4567 Mon - Sat, 10am - 6pm Email info@eclataesthetics.com Reply within 24 hours Location Museump"
+  },
+  {
+    "name": "Contact Info",
+    "height": 671,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Phone +(555) 123-4567 Mon - Sat, 10am - 6pm Email info@eclataesthetics.com Reply within 24 hours Location Museump"
+  },
+  {
+    "name": "Phone",
+    "height": 153,
+    "background": "rgb(249, 249, 249)",
+    "text": "Phone +(555) 123-4567 Mon - Sat, 10am - 6pm"
+  },
+  {
+    "name": "Content",
+    "height": 93,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Phone +(555) 123-4567 Mon - Sat, 10am - 6pm"
+  },
+  {
+    "name": "Email",
+    "height": 153,
+    "background": "rgb(249, 249, 249)",
+    "text": "Email info@eclataesthetics.com Reply within 24 hours"
+  },
+  {
+    "name": "Content",
+    "height": 93,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Email info@eclataesthetics.com Reply within 24 hours"
+  },
+  {
+    "name": "Location",
+    "height": 153,
+    "background": "rgb(249, 249, 249)",
+    "text": "Location Museumplein 21 1071DJ Amsterdam"
+  },
+  {
+    "name": "Content",
+    "height": 93,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21 1071DJ Amsterdam"
+  },
+  {
+    "name": "Opening Hours",
+    "height": 183,
+    "background": "rgb(249, 249, 249)",
+    "text": "Opening Hours Monday to Friday 10am - 6pm Saturday 10am - 7pm Sunday Closed"
+  },
+  {
+    "name": "Content",
+    "height": 123,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Opening Hours Monday to Friday 10am - 6pm Saturday 10am - 7pm Sunday Closed"
+  },
+  {
+    "name": "Contact Form",
+    "height": 671,
+    "background": "rgb(249, 249, 249)",
+    "text": "First Name (required) Last Name (required) Email (requried) Phone Message (requried) Submit"
+  },
+  {
+    "name": "Name",
+    "height": 69,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "First Name (required) Last Name (required)"
+  },
+  {
+    "name": "Default",
+    "height": 40,
+    "background": "rgb(226, 219, 190)",
+    "text": "Submit"
+  },
+  {
+    "name": "Team",
+    "height": 746,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Team Meet the experts behind your glow. A multidisciplinary team of certified professionals, united by passion, pr"
+  },
+  {
+    "name": "Container",
+    "height": 746,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Team Meet the experts behind your glow. A multidisciplinary team of certified professionals, united by passion, pr"
+  },
+  {
+    "name": "Top",
+    "height": 139,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Team Meet the experts behind your glow. A multidisciplinary team of certified professionals, united by passion, pr"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Meet the experts behind your glow."
+  },
+  {
+    "name": "Members",
+    "height": 411,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Dr. Suze van Dijk Medical Aesthetic Physician Facial harmony & subtle injectables. Anna Lindström Lead Skin Therapist"
+  },
+  {
+    "name": "Variant 1",
+    "height": 411,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Dr. Suze van Dijk Medical Aesthetic Physician Facial harmony & subtle injectables."
+  },
+  {
+    "name": "Image",
+    "height": 280,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Variant 1",
+    "height": 411,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Anna Lindström Lead Skin Therapist Texture refinement & glow treatments."
+  },
+  {
+    "name": "Image",
+    "height": 280,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Variant 1",
+    "height": 411,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Leila de Vries Senior Aesthetic Physician Advanced skin rejuvenation."
+  },
+  {
+    "name": "Image",
+    "height": 280,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Variant 1",
+    "height": 411,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Anna Lindström Lead Skin Therapist Texture refinement & glow treatments."
+  },
+  {
+    "name": "Image",
+    "height": 280,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "FAQ",
+    "height": 623,
+    "background": "rgb(255, 255, 255)",
+    "text": "FAQ Have a question? We're here to help. Everything you need to know before booking your appointment. Still have ques"
+  },
+  {
+    "name": "Container",
+    "height": 623,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "FAQ Have a question? We're here to help. Everything you need to know before booking your appointment. Still have ques"
+  },
+  {
+    "name": "Left Column",
+    "height": 266,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "FAQ Have a question? We're here to help. Everything you need to know before booking your appointment. Still have ques"
+  },
+  {
+    "name": "Heading",
+    "height": 112,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Have a question? We're here to help."
+  },
+  {
+    "name": "Content",
+    "height": 65,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Everything you need to know before booking your appointment. Still have questions? Our team is happy to assist you."
+  },
+  {
+    "name": "FAQs",
+    "height": 463,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Do I need a consultation before booking a treatment? How do I prepare for my appointment? Is there any downtime? Are you"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "Do I need a consultation before booking a treatment?"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "How do I prepare for my appointment?"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "Is there any downtime?"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "Are your treatments safe?"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "Can I combine treatments?"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "What is your cancellation policy?"
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

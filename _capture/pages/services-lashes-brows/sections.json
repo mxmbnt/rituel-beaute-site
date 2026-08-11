@@ -1,0 +1,578 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Book a Consultation See All Pr"
+  },
+  {
+    "name": "Container",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Book a Consultation See All Pr"
+  },
+  {
+    "name": "Left Column",
+    "height": 234,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Book a Consultation See All Pr"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows"
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation See All Prices"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Treatments",
+    "height": 3128,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift €65 45 - 60 min. A lifting treatment that enhances your natural lashes for a longer, open-eye effect. Resul"
+  },
+  {
+    "name": "Container",
+    "height": 3128,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift €65 45 - 60 min. A lifting treatment that enhances your natural lashes for a longer, open-eye effect. Resul"
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Lash Lift €65 45 - 60 min. A lifting treatment that enhances your natural lashes for a longer, open-eye effect. Resul"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift €65 45 - 60 min. A lifting treatment that enhances your natural lashes for a longer, open-eye effect."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift €65 45 - 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€65 45 - 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lashes appear lifted and darker without extensions. Results last 6-8 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lashes appear lifted and darker without extensions. Results last 6-8 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lashes appear lifted and darker without extensions. Results last 6-8 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Lash Lift & Tint €75 60 min. Lifted lashes combined with a deep tint for added definition and contrast. Results Dark"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift & Tint €75 60 min. Lifted lashes combined with a deep tint for added definition and contrast."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Lift & Tint €75 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€75 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Darker, lifted lashes with mascara-like definition. Lasts 6-8 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Darker, lifted lashes with mascara-like definition. Lasts 6-8 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Darker, lifted lashes with mascara-like definition. Lasts 6-8 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Classic Lash Extensions €95 (new set) 90 - 120 min. One extension applied per natural lash for a refined, natural enh"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Classic Lash Extensions €95 (new set) 90 - 120 min. One extension applied per natural lash for a refined, natural enh"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Classic Lash Extensions €95 (new set) 90 - 120 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€95 (new set) 90 - 120 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Refills recommended every 2-3 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Refills recommended every 2-3 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Refills recommended every 2-3 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Russian Volume Lash Extensions €115 (new set) 120 min. Multiple ultra-fine extensions applied per lash for fuller, dr"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Volume Lash Extensions €115 (new set) 120 min. Multiple ultra-fine extensions applied per lash for fuller, dr"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Russian Volume Lash Extensions €115 (new set) 120 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€115 (new set) 120 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Dense, voluminous lashes. Refills every 2-3 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Dense, voluminous lashes. Refills every 2-3 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Dense, voluminous lashes. Refills every 2-3 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 261,
+    "background": "rgb(249, 249, 249)",
+    "text": "Lash Refill €55 - €75 (depending on style & timing) 60 - 75 min. Maintenance appointment to refresh and rebalance exi"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Refill €55 - €75 (depending on style & timing) 60 - 75 min. Maintenance appointment to refresh and rebalance exi"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lash Refill €55 - €75 (depending on style & timing) 60 - 75 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€55 - €75 (depending on style & timing) 60 - 75 min."
+  },
+  {
+    "name": "Info",
+    "height": 55,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Downtime"
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Brow Shaping €25 20 - 30 min. Precision shaping tailored to your facial structure for balanced defintion. Results Cl"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Shaping €25 20 - 30 min. Precision shaping tailored to your facial structure for balanced defintion."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Shaping €25 20 - 30 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€25 20 - 30 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Clean, structured brows enhancing your natural features. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Clean, structured brows enhancing your natural features."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Clean, structured brows enhancing your natural features."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Brow Tint €20 20 min. Subtle tinting to enhance brow depth and definition. Results Fuller-looking brows lasting 3-4"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Tint €20 20 min. Subtle tinting to enhance brow depth and definition."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Tint €20 20 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€20 20 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fuller-looking brows lasting 3-4 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fuller-looking brows lasting 3-4 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fuller-looking brows lasting 3-4 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Brow Lamination €60 45 min. A smoothing treatment that lifts and sets brow hairs into a fuller shape. Results Fluffi"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Lamination €60 45 min. A smoothing treatment that lifts and sets brow hairs into a fuller shape."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Lamination €60 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€60 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fluffier, more defined brows lasting 6-8 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fluffier, more defined brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Fluffier, more defined brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Brow Lamination & Tint €70 60 min. Lifted, sculpted brows combined with tint for enhanced depth and symmetry. Results"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Lamination & Tint €70 60 min. Lifted, sculpted brows combined with tint for enhanced depth and symmetry."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Lamination & Tint €70 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€70 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Structured, fuller brows lasting 6-8 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Structured, fuller brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Structured, fuller brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Signature Lash & Brow Treatment €125 75 - 90 min. A combined lash lift and brow lamination for a complete eye-framing"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Signature Lash & Brow Treatment €125 75 - 90 min. A combined lash lift and brow lamination for a complete eye-framing"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Signature Lash & Brow Treatment €125 75 - 90 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€125 75 - 90 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lifted lashes and sculpted brows lasting 6-8 weeks. Downtime"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lifted lashes and sculpted brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Lifted lashes and sculpted brows lasting 6-8 weeks."
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

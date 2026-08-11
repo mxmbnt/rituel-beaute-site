@@ -1,0 +1,60 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Skin
+SPAN: Treatments
+P: Advanced treatments designed to restore glow and refine texture.
+P: Book a Consultation
+P: See All Prices
+H3: Hydrafacial
+H4: €120
+P: 45 - 60 min.
+P: A deep-cleansing, exfoliating and hydrating treatment for instant glow and clarity.
+P: Results
+P: Immediately smoother, brighter skin with improved hydration. Ideal before events.
+P: Downtime
+P: No downtime.
+P: Free Consultation
+H3: Chemical Peel - Light
+H4: €95
+P: 30 min.
+P: Gentle exfoliating peel to refresh and brighten the skin.
+P: Brighter, more even complexion within days. Best in a treatment series.
+P: Mild peeling or dryness for 2-3 days.
+H3: Chemical Peel - Advanced
+H4: €150
+P: 30 - 45 min.
+P: Stronger resurfacing peel targeting pigmentation, acne scars and fine lines.
+P: Noticeably smoother and clearer skin. Full results visible after 7-10 days.
+P: Peeling and redness for 3-5 days.
+H3: Microneedling with PRP
+H4: €250
+P: 60 - 75 min.
+P: Advanced collagen induction enhanced with platelet-rich plasma for intensified rejuvenation.
+P: Enhanced skin regeneration and improved tone. Results develop over 4-6 weeks.
+P: Redness for 1-2 days.
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

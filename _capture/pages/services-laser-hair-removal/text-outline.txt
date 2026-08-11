@@ -1,0 +1,69 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Laser
+SPAN: Hair
+SPAN: Removal
+P: A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft and effortlessly polished.
+P: Book a Consultation
+P: See All Prices
+H3: Laser Hair Removal - Small Area
+H4: €45
+P: per session
+P: 15 - 20 min.
+P: Precise, long-term hair reduction for smaller areas such as upper lip or chin.
+P: Results
+P: Permanent hair reduction after 6-8 sessions. Maintenance may be needed once or twice per year.
+P: Downtime
+P: No downtime. Mild redness may occur for a few hours.
+P: Free Consultation
+H3: Laser Hair Removal - Medium Area
+H4: €75
+P: 20 - 30 min.
+P: Effective hair reduction for areas such as underarms or bikini line.
+P: Permanent hair reduction after 6-8 sessions. Occasional maintenance recommended.
+P: No downtime. Temporary redness possible.
+H3: Laser Hair Removal - Large Area
+H4: €250
+P: 45 - 60 min.
+P: Comprehensive treatment for smooth, hair-free legs with lasting results.
+P: Long-term hair reduction after 6-8 sessions.
+P: No downtime. Mild redness possible.
+H3: Laser Hair Removal - Full Body
+H4: €450
+P: 90 - 120 min.
+P: A complete solution for long-term hair reduction across multiple areas.
+P: Permanent reduction after a full treatment cycle.
+P: No downtime. Slight skin sensitivity may occur.
+H3: Laser Hair Removal - Package
+P: from
+H4: €240
+P: Duration varies per area
+P: Complete treatment course for optimal, long-lasting results.
+P: Best long-term results achieved after completing full course.
+P: None
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Container",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Left Column",
+    "height": 234,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Book a Consultation See All Prices"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments"
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation See All Prices"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Treatments",
+    "height": 1292,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Hydrafacial €120 45 - 60 min. A deep-cleansing, exfoliating and hydrating treatment for instant glow and clarity. Res"
+  },
+  {
+    "name": "Container",
+    "height": 1292,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Hydrafacial €120 45 - 60 min. A deep-cleansing, exfoliating and hydrating treatment for instant glow and clarity. Res"
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Hydrafacial €120 45 - 60 min. A deep-cleansing, exfoliating and hydrating treatment for instant glow and clarity. Res"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Hydrafacial €120 45 - 60 min. A deep-cleansing, exfoliating and hydrating treatment for instant glow and clarity."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Hydrafacial €120 45 - 60 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€120 45 - 60 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediately smoother, brighter skin with improved hydration. Ideal before events. Downtime No downtime."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediately smoother, brighter skin with improved hydration. Ideal before events."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediately smoother, brighter skin with improved hydration. Ideal before events."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Chemical Peel - Light €95 30 min. Gentle exfoliating peel to refresh and brighten the skin. Results Brighter, more e"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Chemical Peel - Light €95 30 min. Gentle exfoliating peel to refresh and brighten the skin."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Chemical Peel - Light €95 30 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€95 30 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Brighter, more even complexion within days. Best in a treatment series. Downtime Mild peeling or dryness for"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Brighter, more even complexion within days. Best in a treatment series."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Brighter, more even complexion within days. Best in a treatment series."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild peeling or dryness for 2-3 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild peeling or dryness for 2-3 days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Chemical Peel - Advanced €150 30 - 45 min. Stronger resurfacing peel targeting pigmentation, acne scars and fine lines"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Chemical Peel - Advanced €150 30 - 45 min. Stronger resurfacing peel targeting pigmentation, acne scars and fine lines"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Chemical Peel - Advanced €150 30 - 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€150 30 - 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Noticeably smoother and clearer skin. Full results visible after 7-10 days. Downtime Peeling and redness for"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Noticeably smoother and clearer skin. Full results visible after 7-10 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Noticeably smoother and clearer skin. Full results visible after 7-10 days."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Peeling and redness for 3-5 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Peeling and redness for 3-5 days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Microneedling with PRP €250 60 - 75 min. Advanced collagen induction enhanced with platelet-rich plasma for intensifie"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Microneedling with PRP €250 60 - 75 min. Advanced collagen induction enhanced with platelet-rich plasma for intensifie"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Microneedling with PRP €250 60 - 75 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€250 60 - 75 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Enhanced skin regeneration and improved tone. Results develop over 4-6 weeks. Downtime Redness for 1-2 days."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Enhanced skin regeneration and improved tone. Results develop over 4-6 weeks."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Enhanced skin regeneration and improved tone. Results develop over 4-6 weeks."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Redness for 1-2 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Redness for 1-2 days."
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]

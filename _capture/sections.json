@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 900,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined Beauty. Expert Precision. From brows and lashes to advanced aesthetic treatments, we enhance your natural bea"
+  },
+  {
+    "name": "Container",
+    "height": 900,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined Beauty. Expert Precision. From brows and lashes to advanced aesthetic treatments, we enhance your natural bea"
+  },
+  {
+    "name": "Left",
+    "height": 800,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined Beauty. Expert Precision. From brows and lashes to advanced aesthetic treatments, we enhance your natural bea"
+  },
+  {
+    "name": "Content",
+    "height": 180,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined Beauty. Expert Precision. From brows and lashes to advanced aesthetic treatments, we enhance your natural bea"
+  },
+  {
+    "name": "Heading",
+    "height": 123,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined Beauty. Expert Precision."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From brows and lashes to advanced aesthetic treatments, we enhance your natural beauty with expert care and precision."
+  },
+  {
+    "name": "Buttons",
+    "height": 48,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book Appontment View Treatments"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book Appontment"
+  },
+  {
+    "name": "Light w/ Icon",
+    "height": 48,
+    "background": "rgba(255, 255, 255, 0.15)",
+    "text": "View Treatments"
+  },
+  {
+    "name": "Right",
+    "height": 800,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brows Lashes Injectables Nails Skin Treatment"
+  },
+  {
+    "name": "Stats",
+    "height": 170,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "15+ Years of Exprience 10,000+ Happy Clients 25+ Treatment Options 98% Satisfaction Rate"
+  },
+  {
+    "name": "Container",
+    "height": 170,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "15+ Years of Exprience 10,000+ Happy Clients 25+ Treatment Options 98% Satisfaction Rate"
+  },
+  {
+    "name": "Item",
+    "height": 70,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "15+ Years of Exprience"
+  },
+  {
+    "name": "Item",
+    "height": 70,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "10,000+ Happy Clients"
+  },
+  {
+    "name": "Item",
+    "height": 70,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "25+ Treatment Options"
+  },
+  {
+    "name": "Item",
+    "height": 70,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "98% Satisfaction Rate"
+  },
+  {
+    "name": "Text Center",
+    "height": 237,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Empower your skincare The perfect balance between clinical expertise and refined beauty."
+  },
+  {
+    "name": "Container",
+    "height": 237,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Empower your skincare The perfect balance between clinical expertise and refined beauty."
+  },
+  {
+    "name": "Heading",
+    "height": 112,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "The perfect balance between clinical expertise and refined beauty."
+  },
+  {
+    "name": "Bento",
+    "height": 591,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Seasonal Highlight Platinum Glow Facial Luminous Complexion Advanced Japanese Technology Deep Cell Renewal Learn Mo"
+  },
+  {
+    "name": "Container",
+    "height": 591,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Seasonal Highlight Platinum Glow Facial Luminous Complexion Advanced Japanese Technology Deep Cell Renewal Learn Mo"
+  },
+  {
+    "name": "Left Column",
+    "height": 431,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Seasonal Highlight Platinum Glow Facial Luminous Complexion Advanced Japanese Technology Deep Cell Renewal Learn Mo"
+  },
+  {
+    "name": "Heading",
+    "height": 112,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Platinum Glow Facial"
+  },
+  {
+    "name": "List",
+    "height": 92,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Luminous Complexion Advanced Japanese Technology Deep Cell Renewal"
+  },
+  {
+    "name": "Right Column",
+    "height": 431,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Summer Treatment Experience our most exclusive facial powered by cutting-edge Japanese skincare technology fo"
+  },
+  {
+    "name": "Card",
+    "height": 222,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Summer Treatment Experience our most exclusive facial powered by cutting-edge Japanese skincare technology fo"
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Experience our most exclusive facial powered by cutting-edge Japanese skincare technology for radiant, youthful skin."
+  },
+  {
+    "name": "Card",
+    "height": 185,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Clinical-Grade Safety All treatments are performed using carefully selected, medically approved formulations and advanc"
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "All treatments are performed using carefully selected, medically approved formulations and advanced techniques to ensure"
+  },
+  {
+    "name": "Services",
+    "height": 1740,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Services What we offer. Feel the difference with expert care that restores and revitalizes. Full Services List M"
+  },
+  {
+    "name": "Container",
+    "height": 1740,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Services What we offer. Feel the difference with expert care that restores and revitalizes. Full Services List M"
+  },
+  {
+    "name": "Left Column",
+    "height": 214,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Services What we offer. Feel the difference with expert care that restores and revitalizes. Full Services List"
+  },
+  {
+    "name": "Heading",
+    "height": 56,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "What we offer."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Feel the difference with expert care that restores and revitalizes."
+  },
+  {
+    "name": "Primary",
+    "height": 48,
+    "background": "rgb(226, 219, 190)",
+    "text": "Full Services List"
+  },
+  {
+    "name": "Services",
+    "height": 1580,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Highlight",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Text",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft"
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft and effortlessly pol"
+  },
+  {
+    "name": "Highlight",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Most Popular Injectables Refined, natural-looking enhancements performed with precision and care. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Injectables Refined, natural-looking enhancements performed with precision and care. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 69,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables Refined, natural-looking enhancements performed with precision and care."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 69,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 69,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 69,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments."
+  },
+  {
+    "name": "Skin Analysis",
+    "height": 518,
+    "background": "rgb(249, 249, 249)",
+    "text": "Skin Analysis Your journey to radiant skin. Our Advanced Skin Analysis Test provides a detailed insight into your skin"
+  },
+  {
+    "name": "Container",
+    "height": 518,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Analysis Your journey to radiant skin. Our Advanced Skin Analysis Test provides a detailed insight into your skin"
+  },
+  {
+    "name": "Top Content",
+    "height": 112,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Analysis Your journey to radiant skin. Our Advanced Skin Analysis Test provides a detailed insight into your skin"
+  },
+  {
+    "name": "Title & Content",
+    "height": 67,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Your journey to radiant skin. Our Advanced Skin Analysis Test provides a detailed insight into your skin's health, iden"
+  },
+  {
+    "name": "Heading",
+    "height": 56,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Your journey to radiant skin."
+  },
+  {
+    "name": "Content",
+    "height": 67,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Our Advanced Skin Analysis Test provides a detailed insight into your skin's health, identifying concerns and helping yo"
+  },
+  {
+    "name": "Steps",
+    "height": 210,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "{ Step 1 } In-Depth Analysis We start with a personal skin analysis. Our specialists take the time to understand your"
+  },
+  {
+    "name": "Step 1",
+    "height": 115,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "{ Step 1 } In-Depth Analysis We start with a personal skin analysis. Our specialists take the time to understand your"
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "We start with a personal skin analysis. Our specialists take the time to understand your unique skin needs and goals."
+  },
+  {
+    "name": "Step 2",
+    "height": 138,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "{ Step 2 } Custom Treatment Plan We create a tailor-made plan targeting your skin type and condition, utilizing advanc"
+  },
+  {
+    "name": "Content",
+    "height": 67,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "We create a tailor-made plan targeting your skin type and condition, utilizing advanced techniques like microneedling an"
+  },
+  {
+    "name": "Step 3",
+    "height": 138,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "{ Step 3 } Lasting Results & Advice See immediate results after treatment. We provide a clear plan for follow-up and a"
+  },
+  {
+    "name": "Content",
+    "height": 67,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "See immediate results after treatment. We provide a clear plan for follow-up and advice on nutrition and skincare to sup"
+  },
+  {
+    "name": "Testimonials",
+    "height": 498,
+    "background": "rgb(255, 255, 255)",
+    "text": "Testimonials What our clients say Subtle, balanced and beautifully natural. I feel like myself - just more refreshed."
+  },
+  {
+    "name": "Container",
+    "height": 498,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Testimonials What our clients say Subtle, balanced and beautifully natural. I feel like myself - just more refreshed."
+  },
+  {
+    "name": "Top Content",
+    "height": 101,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Testimonials What our clients say"
+  },
+  {
+    "name": "Heading",
+    "height": 56,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "What our clients say"
+  },
+  {
+    "name": "Testimonials",
+    "height": 200,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Subtle, balanced and beautifully natural. I feel like myself - just more refreshed. Lip Filler Jennifer K. My skin ha"
+  },
+  {
+    "name": "Variant 1",
+    "height": 200,
+    "background": "rgb(255, 255, 255)",
+    "text": "Subtle, balanced and beautifully natural. I feel like myself - just more refreshed. Lip Filler Jennifer K."
+  },
+  {
+    "name": "Review",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Subtle, balanced and beautifully natural. I feel like myself - just more refreshed."
+  },
+  {
+    "name": "Client + Treatment",
+    "height": 52,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lip Filler Jennifer K."
+  },
+  {
+    "name": "Variant 1",
+    "height": 200,
+    "background": "rgb(255, 255, 255)",
+    "text": "My skin has never looked this luminous. Smooth, hydrated and glowing without makeup. Platinum Glow Facial Hannah W."
+  },
+  {
+    "name": "Review",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "My skin has never looked this luminous. Smooth, hydrated and glowing without makeup."
+  },
+  {
+    "name": "Client + Treatment",
+    "height": 52,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Platinum Glow Facial Hannah W."
+  },
+  {
+    "name": "Variant 1",
+    "height": 200,
+    "background": "rgb(255, 255, 255)",
+    "text": "Perfect shape, perfectly natural. It completely lifted my face without looking overdone. Brow Lamination E."
+  },
+  {
+    "name": "Review",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Perfect shape, perfectly natural. It completely lifted my face without looking overdone."
+  },
+  {
+    "name": "Client + Treatment",
+    "height": 52,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Brow Lamination E."
+  },
+  {
+    "name": "Event",
+    "height": 722,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Launch Summer Skin Soirée. An intimate evening unveiling our latest Hyrdo-Infusion technology - designed for"
+  },
+  {
+    "name": "Container",
+    "height": 722,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Launch Summer Skin Soirée. An intimate evening unveiling our latest Hyrdo-Infusion technology - designed for"
+  },
+  {
+    "name": "Right Column",
+    "height": 562,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Launch Summer Skin Soirée. An intimate evening unveiling our latest Hyrdo-Infusion technology - designed for"
+  },
+  {
+    "name": "Content",
+    "height": 297,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Exclusive Launch Summer Skin Soirée. An intimate evening unveiling our latest Hyrdo-Infusion technology - designed for"
+  },
+  {
+    "name": "Heading",
+    "height": 56,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Summer Skin Soirée."
+  },
+  {
+    "name": "Accordion",
+    "height": 124,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "The Experience Why Attend"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "The Experience"
+  },
+  {
+    "name": "Open",
+    "height": 57,
+    "background": "rgb(255, 255, 255)",
+    "text": "Why Attend"
+  },
+  {
+    "name": "Button",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "RSVP Now Limited guest list ● RSVP required"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "RSVP Now"
+  },
+  {
+    "name": "FAQ",
+    "height": 623,
+    "background": "rgb(255, 255, 255)",
+    "text": "FAQ Have a question? We're here to help. Everything you need to know before booking your appointment. Still have ques"
+  },
+  {
+    "name": "Container",
+    "height": 623,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "FAQ Have a question? We're here to help. Everything you need to know before booking your appointment. Still have ques"
+  }
+]

@@ -1,0 +1,67 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: Nails
+P: Strengthening and aesthetic nail treatments for polished results.
+P: Book a Consultation
+P: See All Prices
+H3: BIAB - Natural Strength Overlay
+H4: €55
+P: 60 min.
+P: Strengthening builder gel applied over the natural nail for a clean, polished finish.
+P: Results
+P: Downtime
+P: Free Consultation
+H3: BIAB - With Color
+H4: €60
+P: 75 min.
+P: Builder gel with a refined color finish for long-lasting strength and elegance.
+H3: BIAB - Removal & New Set
+H4: €65
+P: 75 - 90 min.
+P: Safe removal followed by a fresh BIAB application to maintain nail health.
+H3: Gel Polish Manicure
+H4: €45
+P: 45 - 60 min.
+P: Long-lasting gel color with a high-gloss, chip-resistant finish.
+H3: Gel Polish - Removal & New Color
+H4: €50
+P: Professional removal and fresh gel polish application.
+H3: Russian Manicure
+P: with gel polish
+P: 60 - 75 min.
+P: Precision cuticle work for an ultra-clean, refined nail finish.
+H3: Luxury Manicure
+P: Complete nail care treatment including shaping, cuticle care, exfoliation and hydration.
+P: Healthy, nourished nails and softened hands.
+H3: Nail Repair
+H4: €7
+P: per nail
+P: 10 - 15 min.
+P: Repair of a cracked or broken nail using strengthening gel.
+P: Restored nail structure and seamless finish.
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

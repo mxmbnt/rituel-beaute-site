@@ -1,0 +1,41 @@
+H3: Éclat Aesthetics
+P: Home
+P: Services
+P: Prices
+P: About
+P: Blog
+P: Contact
+SPAN: The
+SPAN: Éclat
+SPAN: journal.
+P: Where clinical expertise meets modern beauty. Discover treatment guides, expert advice and behind-the-scenes insights from our multidisciplinary team.
+H3: Platinum Glow Facial
+P: In the world of advanced skincare, true glow isn’t created with highlighter — it’s built at a cellular level.
+P: Read Article
+H3: Why Skin Quality Is The New Anti-Aging
+P: Forget chasing wrinkles. The future of aesthetics is healthy, radiant skin.
+H3: Laser Hair Removal: What to Expect From Your First Session
+P: Considering laser hair removal? Here's exactly what happens during your first appointment - and how to prepare.
+H3: The Art of Natural-Looking Injectables
+P: Subtle enhancements, refined results. Here's how modern injectables are designed to enhance - never overpower - your natural beauty.
+P: Get Template
+H3: Éclat Aesthetics.
+P: Combining nature and science, we create skincare that nurtures your skin and respects the planet. Healthy, radiant skin starts here.
+H4: Pages
+H4: Utility
+P: 404
+H4: Contact
+P: info@eclataesthetics.com
+P: +(555) 123-4567
+P: Contact Us
+H4: Location
+P: Museumplein 21, 1071 DJ Amsterdam
+P: Monday to Friday
+P: 10am - 6pm
+P: Saturday
+P: 10am - 7pm
+P: Sunday
+P: Closed
+P: © Made by Lute Studios
+P: Terms and Conditions
+P: Create a free website with Framer, the website builder loved by startups, designers and agencies.

@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables Refined, natural-looking enhancements performed with precision and care. Book a Consultation See All Pric"
+  },
+  {
+    "name": "Container",
+    "height": 474,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables Refined, natural-looking enhancements performed with precision and care. Book a Consultation See All Pric"
+  },
+  {
+    "name": "Left Column",
+    "height": 234,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables Refined, natural-looking enhancements performed with precision and care. Book a Consultation See All Pric"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables"
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation See All Prices"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Treatments",
+    "height": 2863,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area 30 - 40 min. Long-lasting reduction of underarm perspiration."
+  },
+  {
+    "name": "Container",
+    "height": 2863,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area 30 - 40 min. Long-lasting reduction of underarm perspiration."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area 30 - 40 min. Long-lasting reduction of underarm perspiration."
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area 30 - 40 min. Long-lasting reduction of underarm perspiration."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Excessive Sweating (Hyperhidrosis) From €395 per area 30 - 40 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €395 per area 30 - 40 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Reduction within 7-14 days. Results last 6-9 months. Downtime No downtime."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Reduction within 7-14 days. Results last 6-9 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Reduction within 7-14 days. Results last 6-9 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime."
+  },
+  {
+    "name": "Default",
+    "height": 306,
+    "background": "rgb(249, 249, 249)",
+    "text": "Profhilo - Skin Remodeling Treatment €275 per session 30 min. Advanced injectable hydration that improves skin firmne"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Profhilo - Skin Remodeling Treatment €275 per session 30 min. Advanced injectable hydration that improves skin firmne"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Profhilo - Skin Remodeling Treatment €275 per session 30 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€275 per session 30 min."
+  },
+  {
+    "name": "Info",
+    "height": 99,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Improved texture and glow within 4 weeks. Two sessions recommended. Results last 6-9 months. Downtime Small i"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Improved texture and glow within 4 weeks. Two sessions recommended. Results last 6-9 months."
+  },
+  {
+    "name": "Text",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Improved texture and glow within 4 weeks. Two sessions recommended. Results last 6-9 months."
+  },
+  {
+    "name": "Text",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Improved texture and glow within 4 weeks. Two sessions recommended. Results last 6-9 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Small injection bumps for 24-48 hours."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Small injection bumps for 24-48 hours."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Under Eye Filler From €399 30 - 45 min. Softens hollow under-eyes for a fresher, well-rested appearance. Results I"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Under Eye Filler From €399 30 - 45 min. Softens hollow under-eyes for a fresher, well-rested appearance."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Under Eye Filler From €399 30 - 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €399 30 - 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate improvement. Results last 12-18 months. Downtime Mild swelling or bruising possible for several day"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate improvement. Results last 12-18 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate improvement. Results last 12-18 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild swelling or bruising possible for several days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild swelling or bruising possible for several days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Jawline Contouring From €349 per 1 ml 30 - 45 min. Enhances facial definition with structured yet natural contourin"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Jawline Contouring From €349 per 1 ml 30 - 45 min. Enhances facial definition with structured yet natural contourin"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Jawline Contouring From €349 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €349 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible improvement immediately. Results last 12-18 months. Downtime Possible swelling or mild bruising for 3"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible improvement immediately. Results last 12-18 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible improvement immediately. Results last 12-18 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Possible swelling or mild bruising for 3-5 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Possible swelling or mild bruising for 3-5 days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Cheek Filler From €349 per 1 ml 30 - 45 min. Restores volume and enhances facial structure with refined lift. Resu"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Cheek Filler From €349 per 1 ml 30 - 45 min. Restores volume and enhances facial structure with refined lift."
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Cheek Filler From €349 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €349 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate lifting effect. Results last 12-18 months. Downtime Mild swelling or tenderness for a few days."
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate lifting effect. Results last 12-18 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate lifting effect. Results last 12-18 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild swelling or tenderness for a few days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Mild swelling or tenderness for a few days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Lip Enhancement Hyaluronic Acid From €249 per 1 ml 30 - 45 min. Naturally enhanced volume and contour with soft, ba"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lip Enhancement Hyaluronic Acid From €249 per 1 ml 30 - 45 min. Naturally enhanced volume and contour with soft, ba"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lip Enhancement Hyaluronic Acid From €249 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "From €249 per 1 ml 30 - 45 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate volume. Final result after 1-2 weeks once swelling settles. Lasts 9-12 months. Downtime Swelling an"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate volume. Final result after 1-2 weeks once swelling settles. Lasts 9-12 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Immediate volume. Final result after 1-2 weeks once swelling settles. Lasts 9-12 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Swelling and mild bruising possible for 2-5 days."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime Swelling and mild bruising possible for 2-5 days."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Natural Looking Botox - 3 Zones €395 30 - 40 min. Comprehensive wrinkle relaxation for a refreshed yet natural appeara"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 3 Zones €395 30 - 40 min. Comprehensive wrinkle relaxation for a refreshed yet natural appeara"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 3 Zones €395 30 - 40 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€395 30 - 40 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Smoother appearance within 7-14 days. Results last 3-4 months. Downtime No downtime. Temporary mild swelling"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Smoother appearance within 7-14 days. Results last 3-4 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Smoother appearance within 7-14 days. Results last 3-4 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Temporary mild swelling possible."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Temporary mild swelling possible."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Natural Looking Botox - 2 Zones €295 25 - 35 min. Refined wrinkle reduction across two facial areas for balanced resul"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 2 Zones €295 25 - 35 min. Refined wrinkle reduction across two facial areas for balanced resul"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 2 Zones €295 25 - 35 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€295 25 - 35 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Full effect visible after 10-14 days. Results last 3-4 months. Downtime No downtime. Minor swelling or tender"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Full effect visible after 10-14 days. Results last 3-4 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Full effect visible after 10-14 days. Results last 3-4 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Minor swelling or tenderness possible."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Minor swelling or tenderness possible."
+  },
+  {
+    "name": "Default",
+    "height": 284,
+    "background": "rgb(249, 249, 249)",
+    "text": "Natural Looking Botox - 1 Zone €195 20 - 30 min. Subtle softening of dynamic lines while maintaining natural expressio"
+  },
+  {
+    "name": "Content",
+    "height": 75,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 1 Zone €195 20 - 30 min. Subtle softening of dynamic lines while maintaining natural expressio"
+  },
+  {
+    "name": "Title and Pricing",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Natural Looking Botox - 1 Zone €195 20 - 30 min."
+  },
+  {
+    "name": "Price + Duration",
+    "height": 47,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "€195 20 - 30 min."
+  },
+  {
+    "name": "Info",
+    "height": 77,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible smoothing within 3-7 days. Results last approximately 3-4 months. Downtime No downtime. Mild redness"
+  },
+  {
+    "name": "Effect Duration",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible smoothing within 3-7 days. Results last approximately 3-4 months."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Results Visible smoothing within 3-7 days. Results last approximately 3-4 months."
+  },
+  {
+    "name": "Downtime",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness or small bumps may occur for a few hours."
+  },
+  {
+    "name": "Text",
+    "height": 53,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Downtime No downtime. Mild redness or small bumps may occur for a few hours."
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Desktop",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Container",
+    "height": 158,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "Navbar",
+    "height": 88,
+    "background": "rgb(255, 255, 255)",
+    "text": "Éclat Aesthetics Home Services Prices About Blog Contact"
+  },
+  {
+    "name": "White w/ Icon Animated",
+    "height": 48,
+    "background": "rgb(255, 255, 255)",
+    "text": "Contact"
+  },
+  {
+    "name": "Hero",
+    "height": 406,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Explore our treatments. A curated range of aesthetic and beauty services designed to enhance, refine and rest"
+  },
+  {
+    "name": "Container",
+    "height": 406,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Explore our treatments. A curated range of aesthetic and beauty services designed to enhance, refine and rest"
+  },
+  {
+    "name": "Left Column",
+    "height": 246,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Services Explore our treatments. A curated range of aesthetic and beauty services designed to enhance, refine and rest"
+  },
+  {
+    "name": "Heading",
+    "height": 62,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Explore our treatments."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "A curated range of aesthetic and beauty services designed to enhance, refine and restore - always tailored to you."
+  },
+  {
+    "name": "Buttons",
+    "height": 74,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Book a Consultation View All Prices"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Book a Consultation"
+  },
+  {
+    "name": "Services",
+    "height": 1070,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Container",
+    "height": 1070,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Highlight",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin"
+  },
+  {
+    "name": "Text",
+    "height": 114,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Laser Hair Removal A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft"
+  },
+  {
+    "name": "Content",
+    "height": 67,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "A precise, clinically proven treatment designed to reduce unwanted hair and leave skin smooth, soft and effortlessly pol"
+  },
+  {
+    "name": "Highlight",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Most Popular Injectables Refined, natural-looking enhancements performed with precision and care. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Most Popular Injectables Refined, natural-looking enhancements performed with precision and care. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Injectables Refined, natural-looking enhancements performed with precision and care."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Refined, natural-looking enhancements performed with precision and care."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Skin Treatments Advanced treatments designed to restore glow and refine texture."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Advanced treatments designed to restore glow and refine texture."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Nails Strengthening and aesthetic nail treatments for polished results."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Strengthening and aesthetic nail treatments for polished results."
+  },
+  {
+    "name": "Default",
+    "height": 300,
+    "background": "rgb(255, 255, 255)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Explore Treatment"
+  },
+  {
+    "name": "Image",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": ""
+  },
+  {
+    "name": "Content",
+    "height": 240,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments. Explore Treatment"
+  },
+  {
+    "name": "Text",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Lashes & Brows Enhance definition and symmetry with tailored lash and brow treatments."
+  },
+  {
+    "name": "Content",
+    "height": 45,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Enhance definition and symmetry with tailored lash and brow treatments."
+  },
+  {
+    "name": "Footer",
+    "height": 706,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Container",
+    "height": 706,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Top Content",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "About",
+    "height": 85,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Éclat Aesthetics. Combining nature and science, we create skincare that nurtures your skin and respects the planet. Hea"
+  },
+  {
+    "name": "Middle Content",
+    "height": 410,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog Utility 404 Contact info@eclataesthetics.com +(555) 123-4567 Contact"
+  },
+  {
+    "name": "Navigation",
+    "height": 190,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Pages Services Prices About Contact Blog"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Navigation",
+    "height": 60,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Utility 404"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Contact Info",
+    "height": 181,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Contact info@eclataesthetics.com +(555) 123-4567 Contact Us"
+  },
+  {
+    "name": "Dark w/ Icon",
+    "height": 48,
+    "background": "rgb(31, 32, 33)",
+    "text": "Contact Us"
+  },
+  {
+    "name": "Divider",
+    "height": 338,
+    "background": "rgba(31, 32, 33, 0.1)",
+    "text": ""
+  },
+  {
+    "name": "Location +Opening Hours",
+    "height": 338,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Location Museumplein 21, 1071 DJ Amsterdam Monday to Friday 10am - 6pm Saturday 10am - 7pm Home Sunday Closed"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Monday to Friday 10am - 6pm"
+  },
+  {
+    "name": "Hours",
+    "height": 58,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Saturday 10am - 7pm"
+  },
+  {
+    "name": "Hours",
+    "height": 91,
+    "background": "rgba(0, 0, 0, 0)",
+    "text": "Home Sunday Closed"
+  }
+]
